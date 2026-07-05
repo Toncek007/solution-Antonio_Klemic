@@ -1,0 +1,11 @@
+version: '3.8'
+
+services:
+  api:
+    build: .
+    container_name: tickethub_api
+    ports:
+      - "8000:8000"
+    volumes:
+      # Mapiramo lokalni folder u kontejner kako bi naša SQLite baza preživjela gašenje
+      - .:/app
